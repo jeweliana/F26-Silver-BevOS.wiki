@@ -1,1 +1,1 @@
-**Authors:** Jeweliana Beayon
+**Authors:** 
