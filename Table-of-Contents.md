@@ -6,9 +6,9 @@ Use the following sections to navigate the platform, learn about its features, a
 
 ### 1. Getting Started
    * Introduction to BevOS
-   * Accessing the Platform
+   * Login
+   * Logout
    * Navigating the Dashboard
-   * Understanding the User Interface
 ### 2. Deal Management
    * Overview of Deal Management
    * Searching and Filtering Deals
