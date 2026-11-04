@@ -16,16 +16,16 @@ As development progresses, additional instructions and screenshots will be incor
 
 The following sections provide information about the BevOS platform:
 
-* **Getting Started:** Instructions for accessing BevOS, managing user sessions, and navigating the dashboard.
+* [Getting Started:](Getting-Started) Instructions for accessing BevOS, managing user sessions, and navigating the dashboard.
 
-* **Deal Management:** Information about viewing, searching, and understanding deals.
+* [Deal Management:](Deal-Management) Information about viewing, searching, and understanding deals.
 
-* **Analytics:** Guidance on accessing operational data and understanding available metrics.
+* [Analytics:](Analytics) Guidance on accessing operational data and understanding available metrics.
 
-* **Additional Features & Processes:** Information about additional workflows and features as they become available.
+* [Additional Features & Processes:](Additional-Features-&-Processes) Information about additional workflows and features as they become available.
 
-* **Glossary & Definitions:** Definitions of terminology used throughout the application.
+* [Glossary & Definitions:](Glossary-&-Definitions) Definitions of terminology used throughout the application.
 
-* **References:** Supporting documentation and project resources.
+* [References:](References) Supporting documentation and project resources.
 
-* **Table of Contents:** An organized listing of the user manual's sections.
+* [Table of Contents:](Table-of-Contents) An organized listing of the user manual's sections.
