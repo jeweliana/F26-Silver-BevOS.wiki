@@ -11,9 +11,13 @@ Use the following sections to navigate the platform, learn about its features, a
    * Navigating the Dashboard
 ### 2. Deal Management
    * Overview of Deal Management
-   * Searching and Filtering Deals
+   * Creating a Deal
    * Viewing Deal Information
-   * Understanding Deals
+   * Searching for Deals
+   * Understanding Deal Records
+   * Checking Deal Status
+   * Updating Deal Status
+   * Error and Empty States
 ### 3. Analytics
    * Analytics Overview 
    * Viewing Operational Data
