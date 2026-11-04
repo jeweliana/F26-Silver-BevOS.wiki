@@ -5,9 +5,9 @@
 Use the following sections to navigate the platform, learn about its features, and find instructions for completing common tasks. 
 
 ### 1. Getting Started
-   * Introduction to BevOS
-   * Login
-   * Logout
+   * Overview
+   * Logging In
+   * Logging Out
    * Navigating the Dashboard
 ### 2. Deal Management
    * Overview of Deal Management
