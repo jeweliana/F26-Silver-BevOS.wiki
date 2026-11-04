@@ -1,4 +1,4 @@
-**Authors: Matt Kirby**
+**Authors: Philip De Guzman**
 
 ## Overview
 
