@@ -11,12 +11,13 @@ Use the following sections to navigate the platform, learn about its features, a
    * Navigating the Dashboard
 ### 2. Deal Management
    * Overview of Deal Management
+   * Creating a New Customer
    * Creating a Deal
-   * Viewing Deal Information
-   * Searching for Deals
-   * Understanding Deal Records
-   * Checking Deal Status
-   * Updating Deal Status
+   * Viewing Deals
+   * Searching for a Deal
+   * Updating Deal Information and Status
+   * Customer Purchase Orders
+   * Updating Purchse Order Status
    * Error and Empty States
 ### 3. Analytics
    * Analytics Overview 
