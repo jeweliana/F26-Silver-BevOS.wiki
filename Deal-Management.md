@@ -1,6 +1,6 @@
 **Authors:** Ryan Fee, Julien Fernandes, Jeweliana Beayon
 # Deal Management
-<img width="3024" height="1506" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
 
 ## Overview
 This section of the BevOS User Manual explains how users view, search, and understand deal records retrieved from the system. It will describe how deal records are displayed, how multiple deals appear in the list, and what the user sees when no deal records are available.
@@ -66,7 +66,7 @@ Customer purchase orders (POs) are associated with individual deals and can be c
 Adding a Purchase Order
 
 1. Click View on a deal.
-<img width="2480" height="1168" alt="image" src="https://github.com/user-attachments/assets/5a9b2cbb-fac2-4df1-b6a1-fa789b6f9830" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5a9b2cbb-fac2-4df1-b6a1-fa789b6f9830" />
 2. Select Customer POs.
 <img width="2468" height="1184" alt="image" src="https://github.com/user-attachments/assets/71f74f22-42ce-4602-979c-560eeda1fe3a" />
 3. Click + Add Order.
