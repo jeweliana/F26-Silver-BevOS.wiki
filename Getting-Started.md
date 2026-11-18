@@ -37,4 +37,24 @@ _The Logout option is located in the left navigation menu and allows users to en
 
 ## Navigating the Dashboard
 
-This section will introduce the main BevOS dashboard and explain how users navigate between available features, including Deal Management and Analytics.
+The BevOS dashboard provides users with a central location for accessing the application's primary features. After logging in, users can navigate between different sections using the menu on the left side of the screen. 
+
+The navigation menu includes the following options:
+
+* **Dashboard:** Returns users to the main BevOS control room, which displays an overview of the application's primary features.
+* **Analytics:** Provides access to operational data and analytics.
+* **Deals:** Allows users to access deal records and information related to the deal pipeline.
+* **Administration:** Provides access to administrative functionality for authorized users.
+* **Logout:** Ends the current user session.
+
+At the top of the dashboard, BevOS displays the current user's account information. The main content area contains three information cards:
+
+* **Deals:** Introduces the deal pipeline and records managed by the application.
+* **Analytics:** Describes the application's reporting and analytics functionality.
+* **Accounts:** Provides information about user authentication and account sessions.
+
+To navigate to another section, select the corresponding option from the left navigation menu. The currently selected section is highlighted to help users identify their location within the application.
+
+**BevOS Main Dashboard**
+<img width="1670" height="618" alt="image" src="https://github.com/user-attachments/assets/38d78920-c3ec-422a-a455-dd921a83e4c4" />
+_The BevOs dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features.___
