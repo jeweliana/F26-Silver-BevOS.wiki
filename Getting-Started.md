@@ -68,4 +68,4 @@ Each entry in the feed shows:
 
 The most recent events appear at the top of the list. Activity types include deal status changes, notes added to deals, client contacts, quotes sent, and purchase orders received.
 
-_The BevOs dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features._
+_The BevOS dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features._
