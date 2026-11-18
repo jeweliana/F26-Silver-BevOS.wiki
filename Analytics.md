@@ -1,5 +1,7 @@
 **Authors: Philip De Guzman**
 
+<img width="1114" height="484" alt="Screenshot 2026-11-18 at 12 16 38 PM" src="https://github.com/user-attachments/assets/16a3bb1f-fa0a-430c-af51-35b856466e54" />
+
 ## Overview
 
 This section of the BevOS User Manual introduces the analytics functionality available within the platform. BevOS is designed to provide users with centralized access to operational information, helping them monitor business activities, evaluate performance, and make informed decisions.
