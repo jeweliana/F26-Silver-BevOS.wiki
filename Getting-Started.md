@@ -6,7 +6,19 @@ This section of the BevOS User Manual introduces users to the basic functionalit
 
 ## Logging In
 
-This section will explain how users access BevOS using their account credentials. It will cover the login interface, authentication process, and handling unsuccessful login attempts.
+To access BevOS, users must log in with their assigned account credentials.
+
+1. Open the BevOS application in a web browser.
+2. Select **Login** from the navigation menu on the left side of the screen.
+3. Enter your assigned username in the **Username** field.
+4. Enter your password in the **Password** field.
+5. Click the **Login** button to submit your credentials.
+
+After successfully logging in, users can access the application features available to their account.
+
+**BevOS Login Screen**
+<img width="1912" height="742" alt="image" src="https://github.com/user-attachments/assets/502dfe73-03ec-45c4-86db-da6312d9b03e" />
+
 
 ## Logging Out
 
