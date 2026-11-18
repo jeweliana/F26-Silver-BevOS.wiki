@@ -22,8 +22,12 @@ BevOS is designed to support centralized access to documents associated with bus
 
 Future instructions will explain how users access and manage documents within the application, depending on the functionality available in the completed prototype.
 
-## User Roles
+## User Roles & Administration
 
 BevOS incorporates user authentication and is designed to support role-based access to application features and information. User roles are intended to help ensure that individuals can access the functionality appropriate to their responsibilities.
 
 This section will explain the available user roles, associated permissions, and access restrictions as these capabilities are finalized.
+
+<img width="1335" height="677" alt="Screenshot 2026-11-18 at 12 58 30 PM" src="https://github.com/user-attachments/assets/33ad8e80-2438-47e3-82e5-3ae40e374caa" />
+
+Administrators can manage subusers from the dedicated Administration page seen above. At the top of the page you can enter the details to create a new subuser or remove existing users by clicking 'Delete'.
