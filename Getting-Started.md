@@ -32,8 +32,8 @@ To securely end a BevOS session, users should log out when they have finished us
 Logging out helps prevent unauthorized access to an account, especially when using a shared computer.
 
 **BevOS Dashboard with Logout Option**
-<img width="1913" height="560" alt="image" src="https://github.com/user-attachments/assets/3ca3efa4-fb56-495b-bd97-4806367fe3f6" />
-_The Logout option is located in the left navigation menu and allows users to end their current session._
+<img width="1459" height="828" alt="Screenshot 2026-11-18 at 6 43 48 PM" src="https://github.com/user-attachments/assets/e72622b2-a288-48b4-b04a-ac4361c8a940" />
+
 
 ## Navigating the Dashboard
 
