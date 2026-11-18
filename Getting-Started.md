@@ -56,5 +56,6 @@ At the top of the dashboard, BevOS displays the current user's account informati
 To navigate to another section, select the corresponding option from the left navigation menu. The currently selected section is highlighted to help users identify their location within the application.
 
 **BevOS Main Dashboard**
-<img width="1903" height="552" alt="image" src="https://github.com/user-attachments/assets/4f76125c-8576-4c9a-8d94-87ddcd7d5d7d" />
+<img width="1459" height="828" alt="Screenshot 2026-11-18 at 6 43 48 PM" src="https://github.com/user-attachments/assets/3ec7c264-665e-4971-9796-2128ffd0f3ed" />
+
 _The BevOs dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features._
