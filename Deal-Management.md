@@ -10,11 +10,11 @@ Users can add new customers to BevOS using the New Customer button on the Deals 
 
 1. Click New Customer above the deals table.
 
-<img width="3014" height="1502" alt="image" src="https://github.com/user-attachments/assets/2fd93f76-1fe2-4fa6-8b37-f6028afe22e6" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/2fd93f76-1fe2-4fa6-8b37-f6028afe22e6" />
 
 2. Enter the company name and any additional contact information.
 
-<img width="2492" height="1184" alt="image" src="https://github.com/user-attachments/assets/b5b104c2-afda-4222-9950-8d0ef4c41c5b" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/b5b104c2-afda-4222-9950-8d0ef4c41c5b" />
 
 3. Click Save Customer.
 
@@ -24,10 +24,10 @@ Once saved, the New Deal form will open with the new customer already selected.
 Users can create deals for existing customers to track business transactions.
 
 1. Click *New Deal* on the Deals page.
-<img width="2504" height="1432" alt="image" src="https://github.com/user-attachments/assets/42880ba2-29c9-4fa0-a49c-773986d7b4ff" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/42880ba2-29c9-4fa0-a49c-773986d7b4ff" />
 
 2. Enter a unique deal number, deal name, and select a customer.
-<img width="2476" height="1192" alt="image" src="https://github.com/user-attachments/assets/cd913a02-aa48-4568-a0d4-292649a0f68d" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/cd913a02-aa48-4568-a0d4-292649a0f68d" />
 
 3. Select a status and add any optional information.
 
@@ -36,11 +36,11 @@ Users can create deals for existing customers to track business transactions.
 The new deal will appear in the deals table and can be viewed or edited.
 
 ## Viewing Deals
-<img width="1330" height="506" alt="Screenshot 2026-11-18 at 12 51 02 PM" src="https://github.com/user-attachments/assets/59c187fc-6f97-4c97-b5af-82f4801b1152" />
+<img width="900" height="460" alt="Screenshot 2026-11-18 at 12 51 02 PM" src="https://github.com/user-attachments/assets/59c187fc-6f97-4c97-b5af-82f4801b1152" />
 
 By clicking the blue View button you can open up a particular Deal and see its details such as the Customer associated with the Deal and its current status. Additional details of the Deal such as Packaging Requirements can be viewed by clicking on detail categories near the top,
 
-<img width="1330" height="534" alt="Screenshot 2026-11-18 at 12 53 07 PM" src="https://github.com/user-attachments/assets/d86279c3-de04-4f2b-a1bc-d3a1a2c52329" />
+<img width="900" height="640" alt="Screenshot 2026-11-18 at 12 53 07 PM" src="https://github.com/user-attachments/assets/d86279c3-de04-4f2b-a1bc-d3a1a2c52329" />
 
 ## Searching for a Deal
 The Deals page includes a search bar to help users locate specific deals.
@@ -66,11 +66,11 @@ Customer purchase orders (POs) are associated with individual deals and can be c
 Adding a Purchase Order
 
 1. Click View on a deal.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5a9b2cbb-fac2-4df1-b6a1-fa789b6f9830" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/5a9b2cbb-fac2-4df1-b6a1-fa789b6f9830" />
 2. Select Customer POs.
-<img width="2468" height="1184" alt="image" src="https://github.com/user-attachments/assets/71f74f22-42ce-4602-979c-560eeda1fe3a" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/71f74f22-42ce-4602-979c-560eeda1fe3a" />
 3. Click + Add Order.
-<img width="2388" height="992" alt="image" src="https://github.com/user-attachments/assets/4346c15e-a121-403d-95c1-fae6048951b0" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/4346c15e-a121-403d-95c1-fae6048951b0" />
 4. Enter a unique PO number and any additional order information.
 
 5. Click Save Order.
