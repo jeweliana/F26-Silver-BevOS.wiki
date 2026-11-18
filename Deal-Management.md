@@ -1,6 +1,6 @@
 **Authors:** Ryan Fee, Julien Fernandes, Jeweliana Beayon
 # Deal Management
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
 
 ## Overview
 This section of the BevOS User Manual explains how users view, search, and understand deal records retrieved from the system. It will describe how deal records are displayed, how multiple deals appear in the list, and what the user sees when no deal records are available.
