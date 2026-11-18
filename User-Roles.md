@@ -1,3 +1,6 @@
+# Author
+- Phillip De Guzman
+
 # User Roles and Permissions
 
 Silver-BevOS uses a Role-Based Access Control (RBAC) system to manage user access and permissions. Each user is assigned a role that determines which features and operations they can access within the application.
