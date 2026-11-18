@@ -17,7 +17,7 @@ Use the following sections to navigate the platform, learn about its features, a
    * Searching for a Deal
    * Updating Deal Information and Status
    * Customer Purchase Orders
-   * Updating Purchse Order Status
+   * Updating Purchase Order Status
    * Error and Empty States
 ### 3. Analytics
    * Analytics Overview 
