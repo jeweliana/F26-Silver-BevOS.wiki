@@ -2,7 +2,7 @@
 
 ## Overview
 
-This section of the BevOS User Manual introduces users to the basic functionality of the application. It provides guidance on accessing the system, managing user sessions, and navigating the main interface. Detailed instructions and screenshots will be added as the prototype is finalized.
+This section of the BevOS User Manual introduces users to the basic functionality of the application. It explains how to access BevOS, log in and out of an account, and navigate the main dashboard. These instructions are intended to help users become familiar with the interface before using features such as Deal Management and Analytics.
 
 ## Logging In
 
