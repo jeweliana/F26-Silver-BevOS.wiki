@@ -40,7 +40,7 @@ The new deal will appear in the deals table and can be viewed or edited.
 
 By clicking the blue View button you can open up a particular Deal and see its details such as the Customer associated with the Deal and its current status. Additional details of the Deal such as Packaging Requirements can be viewed by clicking on detail categories near the top,
 
-<img width="900" height="640" alt="Screenshot 2026-11-18 at 12 53 07 PM" src="https://github.com/user-attachments/assets/d86279c3-de04-4f2b-a1bc-d3a1a2c52329" />
+<img width="700" height="500" alt="Screenshot 2026-11-18 at 12 53 07 PM" src="https://github.com/user-attachments/assets/d86279c3-de04-4f2b-a1bc-d3a1a2c52329" />
 
 ## Searching for a Deal
 The Deals page includes a search bar to help users locate specific deals.
