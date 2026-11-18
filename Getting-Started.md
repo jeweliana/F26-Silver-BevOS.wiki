@@ -18,11 +18,22 @@ After successfully logging in, users can access the application features availab
 
 **BevOS Login Screen**
 <img width="1912" height="742" alt="image" src="https://github.com/user-attachments/assets/502dfe73-03ec-45c4-86db-da6312d9b03e" />
-
+_The login screen provides fields for entering a username and password, along with a Log In button to authenticate the user._
 
 ## Logging Out
 
-This section will describe how users securely end their BevOS session using the logout functionality.
+To securely end a BevOS session, users should log out when they have finished using the application.
+
+1. Locate the navegation menu on the left side of the screen. 
+2. Click **Logout** near the bottom of the navigation menu.
+3. BevOS will end the current session and return the user to the signed-out state.
+4. To access authenticated features again, select **Login** and enter your account credentials.
+
+Logging out helps prevent unauthorized access to an account, especially when using a shared computer.
+
+**BevOS Dashboard with Logout Option**
+<img width="1913" height="560" alt="image" src="https://github.com/user-attachments/assets/3ca3efa4-fb56-495b-bd97-4806367fe3f6" />
+_The Logout option is located in the left navigation menu and allows users to end their current session._
 
 ## Navigating the Dashboard
 
