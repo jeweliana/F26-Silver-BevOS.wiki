@@ -82,7 +82,7 @@ Adding a Purchase Order
 
 The new order will appear in the Customer POs table.
 
-##Updating Purchase Order Status 
+## Updating Purchase Order Status 
 1. Open the Customer POs tab for a deal.
 
 2. Select a new status from the dropdown next to the order.
