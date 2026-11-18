@@ -57,4 +57,4 @@ To navigate to another section, select the corresponding option from the left na
 
 **BevOS Main Dashboard**
 <img width="1670" height="618" alt="image" src="https://github.com/user-attachments/assets/38d78920-c3ec-422a-a455-dd921a83e4c4" />
-_The BevOs dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features.___
+_The BevOs dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features._
