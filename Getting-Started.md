@@ -58,4 +58,14 @@ To navigate to another section, select the corresponding option from the left na
 **BevOS Main Dashboard**
 <img width="1459" height="828" alt="Screenshot 2026-11-18 at 6 43 48 PM" src="https://github.com/user-attachments/assets/3ec7c264-665e-4971-9796-2128ffd0f3ed" />
 
+### Recent Activity
+Below the navigation cards, the dashboard displays a Recent Activity feed that lists the most recent events across all deals. This lets users quickly see what has happened in BevOS since they last signed in.
+
+Each entry in the feed shows:
+* An icon indicating the type of event (such as a status change, a note, a sent quote, or a received purchase order).
+* A short description of the event, including the related deal number.
+* The user who performed the action and how long ago it occurred.
+
+The most recent events appear at the top of the list. Activity types include deal status changes, notes added to deals, client contacts, quotes sent, and purchase orders received.
+
 _The BevOs dashboard displays the main navigation menu, signed-in account information, and an overview of the application's primary features._
