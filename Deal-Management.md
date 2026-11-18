@@ -44,6 +44,7 @@ By clicking the blue View button you can open up a particular Deal and see its d
 <img width="700" height="500" alt="Screenshot 2026-11-18 at 12 53 07 PM" src="https://github.com/user-attachments/assets/d86279c3-de04-4f2b-a1bc-d3a1a2c52329" />
 
 ## Searching for a Deal
+<img width="2678" height="1164" alt="image" src="https://github.com/user-attachments/assets/fb317fd4-2e2b-44c8-b9c5-ba7f53e4a8e7" />
 The Deals page includes a search bar to help users locate specific deals.
 
 1. Enter a deal number, name, or customer in the search bar.
