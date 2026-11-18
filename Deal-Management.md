@@ -6,7 +6,7 @@
 The Deals page allows users to view, search, create, and update deals in BevOS. Users can also add new customers and manage purchase orders associated with each deal.
 <img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
 
-##Creating a New Customer
+## Creating a New Customer
 Users can add new customers to BevOS using the New Customer button on the Deals page.
 
 1. Click New Customer above the deals table.
