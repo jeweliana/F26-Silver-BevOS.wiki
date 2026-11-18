@@ -1,9 +1,10 @@
 **Authors:** Ryan Fee, Julien Fernandes, Jeweliana Beayon
 # Deal Management
-<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
+
 
 ## Overview
-This section of the BevOS User Manual explains how users view, search, and understand deal records retrieved from the system. It will describe how deal records are displayed, how multiple deals appear in the list, and what the user sees when no deal records are available.
+The Deals page allows users to view, search, create, and update deals in BevOS. Users can also add new customers and manage purchase orders associated with each deal.
+<img width="900" height="460" alt="image" src="https://github.com/user-attachments/assets/ab308727-0146-4aab-9b11-3ebaea1be0cc" />
 
 ##Creating a New Customer
 Users can add new customers to BevOS using the New Customer button on the Deals page.
@@ -51,14 +52,18 @@ The Deals page includes a search bar to help users locate specific deals.
 
 3. Clear the search bar to view all deals again.
 
-## Understanding a Deal Record
-This section will explain the information contained in a deal record, including the deal number, deal name, associated client, and current status. It will help users interpret what each field represents.
-
-## Checking Deal Status
-This section will describe how users view the current status of a deal and understand what each status indicates about the deal's progress.
-
 ## Updating Deal Status
-This section will describe how authorized users update the status of an existing deal as it progresses. It will explain how status changes are saved and reflected the next time the deal is viewed.
+Users can edit existing deals to update their information or status.
+
+1. Click View on the deal you want to update.
+
+2. Select Edit Deal.
+
+3. Change the necessary information or select a new status.
+
+4. Click Save Changes.
+
+The updated information will be saved and displayed when the deal is viewed again.
 
 ##Customer Purchase Orders
 Customer purchase orders (POs) are associated with individual deals and can be created or updated within the Customer POs tab.
@@ -77,5 +82,24 @@ Adding a Purchase Order
 
 The new order will appear in the Customer POs table.
 
+##Updating Purchase Order Status 
+1. Open the Customer POs tab for a deal.
+
+2. Select a new status from the dropdown next to the order.
+
+3. Click Save Status.
+
+The new status will be saved and displayed in the table.
+
 ## Error and Empty States
-This section will describe the messages users may see when deal information cannot be retrieved or when no deal records are available, and what each message means. 
+BevOS displays messages when information is unavailable or cannot be saved.
+
+- No deals found: No deals are available or match the current search.
+
+- No customer purchase orders yet: The selected deal does not have any purchase orders.
+
+- Unable to load deal details: The system could not retrieve the selected deal.
+
+- Unable to save: Check the required fields and try again.
+
+If an error continues, contact the system administrator.
