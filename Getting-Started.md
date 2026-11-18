@@ -47,7 +47,7 @@ The navigation menu includes the following options:
 * **Administration:** Provides access to administrative functionality for authorized users.
 * **Logout:** Ends the current user session.
 
-At the top of the dashboard, BevOS displays the current user's account information. The main content area contains three information cards:
+At the top of the dashboard, BevOS displays the current user's account information. Below this, under the explore heading the main content area contains three information cards:
 
 * **Deals:** Introduces the deal pipeline and records managed by the application.
 * **Analytics:** Describes the application's reporting and analytics functionality.
