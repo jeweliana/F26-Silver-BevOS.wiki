@@ -1,4 +1,4 @@
-**Authors:** Matt Kirby
+**Authors:** Matt Kirby, Ryan Fee
 
 ## Overview
 
