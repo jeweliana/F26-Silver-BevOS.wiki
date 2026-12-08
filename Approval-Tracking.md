@@ -22,6 +22,9 @@ The All Approvals table displays the following information:
 - **Status:** The current status of the approval request.
 - **Actions:** Available actions for managing the approval request.
 
+<img width="1643" height="607" alt="image" src="https://github.com/user-attachments/assets/117ebafa-4593-4f3f-ac8b-4561130567e0" />
+_Approval Tracking page displaying existing approval requests in the All Approvals table._
+
 # Creating an Approval Request
 
 Approval requests can be created for existing deals to obtain approval for various stages of the beverage packaging process.
@@ -47,3 +50,34 @@ Once the approval request has been successfully submitted, a confirmation messag
 
 <img width="1646" height="892" alt="image" src="https://github.com/user-attachments/assets/5fd2d008-9478-4edb-b59d-23047c772f37" />
 _Successfully submitted approval request displaying a Pending status and confirmation message._
+
+# Viewing Approval Requests
+
+Users can view existing approval requests and access additional information about individual requests through the All Approvals table.
+
+To view an approval request:
+
+1. Select **Approvals** from the left navigation menu.
+2. Locate the desired approval request in the All Approvals table.
+3. Click the **View** button in the Actions column corresponding to the desired request.
+
+The Approval Details panel displays the following information:
+
+- **Approval ID:** The unique identifier assigned to the approval request.
+- **Deal Number:** The deal associated with the request.
+- **Title:** The name of the approval request.
+- **Approval Type:** The category of approval requested.
+- **Status:** The current status of the request.
+- **Description:** Additional information about what requires approval.
+- **Requested By:** The user who created the request.
+- **Assigned Reviewer:** The user responsible for reviewing the request.
+- **Created At:** The date and time the request was created.
+- **Last Updated:** The date and time the request was last modified.
+- **Reviewed By:** The user who approved or rejected the request.
+- **Reviewed At:** The date and time the request was reviewed.
+- **Reviewer Comments:** Comments provided by the reviewer regarding their decision.
+
+To exit the Approval Details panel, click the **Close** button in the upper-right corner.
+
+<img width="1633" height="747" alt="image" src="https://github.com/user-attachments/assets/81bd9b7d-cfbf-4c12-87ff-a2b1023b6c61" />
+_Approval Details panel displaying information for a pending approval request._
