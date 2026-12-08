@@ -40,3 +40,6 @@ To create an approval request:
 Fields marked with an asterisk (*) are required. The Description field is optional.
 
 To exit the form without submitting an approval request, click **Cancel**.
+
+<img width="1622" height="503" alt="image" src="https://github.com/user-attachments/assets/3e2e840c-6994-4285-912a-8c9799b4dda4" />
+_Create Approval Request form with completed approval request information._
