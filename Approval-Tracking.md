@@ -81,3 +81,83 @@ To exit the Approval Details panel, click the **Close** button in the upper-righ
 
 <img width="1633" height="747" alt="image" src="https://github.com/user-attachments/assets/81bd9b7d-cfbf-4c12-87ff-a2b1023b6c61" />
 _Approval Details panel displaying information for a pending approval request._
+
+# Approving or Rejecting Requests
+
+Authorized users can review pending approval requests and determine whether they should be approved or rejected.
+
+To review an approval request:
+
+1. Select **Approvals** from the left navigation menu.
+2. Locate the pending approval request in the All Approvals table.
+3. Click **View** in the Actions column.
+4. Review the information displayed in the Approval Details panel.
+5. Enter comments explaining the decision in the **Reviewer Comments** field.
+6. Select one of the following actions:
+   - **Approve:** Accept the approval request.
+   - **Reject:** Decline the approval request.
+
+Once a request has been approved, the Approval Details panel displays the updated status, the user who reviewed the request, the date and time of the review, and the reviewer comments.
+
+The Approve and Reject buttons are no longer displayed after the request has been approved.
+
+<img width="1627" height="508" alt="image" src="https://github.com/user-attachments/assets/2965bcd8-a7c3-4f8e-9cce-9b3a25bd6a0d" />
+_Approval Details panel displaying an approved request with reviewer comments and review information._
+
+When an approval request is rejected, its status changes to **Rejected**. The Approval Details panel displays the reviewer's identity, the date and time of the review, and any comments explaining the decision.
+
+Once an approval request has been approved or rejected, the Approve and Reject buttons are no longer available.
+
+<img width="1631" height="537" alt="image" src="https://github.com/user-attachments/assets/e7a88bc3-5972-4fa2-9eb9-3db2473b96e4" />
+_Approval Details panel displaying a rejected request with reviewer comments and review information._
+
+# Searching and Filtering Approval Requests
+
+The Approval Tracking page provides search and filtering options to help users locate specific approval requests.
+
+## Searching for Approval Requests
+
+1. Select **Approvals** from the left navigation menu.
+2. Locate the **Search approvals...** field above the All Approvals table.
+3. Enter a search term using any of the following criteria:
+   - Approval Title
+   - Deal Number
+   - Approval Type
+   - Assigned Reviewer
+4. Clear the search field to remove the search criteria.
+
+## Filtering by Status
+
+1. Locate the **Status** dropdown menu above the All Approvals table.
+2. Select one of the following options:
+   - **All Statuses:** Displays approval requests regardless of their status.
+   - **Pending:** Displays requests awaiting a review decision.
+   - **Approved:** Displays requests that have been approved.
+   - **Rejected:** Displays requests that have been rejected.
+3. Select **All Statuses** to remove the status filter.
+
+<img width="1621" height="477" alt="image" src="https://github.com/user-attachments/assets/b2dd0719-a13c-44fe-b997-ddb6d0ca6148" />
+_Available status filtering options in the All Approvals table._
+
+When a status filter is applied, the All Approvals table displays only requests matching the selected status. The approval request counter updates to indicate the number of matching requests out of the total number of approval requests.
+
+<img width="1635" height="352" alt="image" src="https://github.com/user-attachments/assets/b18d2497-b3e8-4161-83a1-d08cde9e999d" />
+_All Approvals table filtered a display only approved requests._
+
+As the user enters a search term, the All Approvals table displays matching approval requests. The approval request counter updates to reflect the number of matching results. Click the X in the search field to clear the search criteria.
+
+<img width="1667" height="367" alt="image" src="https://github.com/user-attachments/assets/62732a72-094d-43a1-aa77-071849dfb5af" />
+_All Approvals table displaying search results for the keyword "Summer."_
+
+<html>
+<body>
+<!--StartFragment--><h1><span>Understanding Approval Statuses</span></h1><p><span>Each approval request is assigned a status that indicates its current stage in the approval process.</span></p>
+Status | Description
+-- | --
+Pending | The approval request has been submitted and is awaiting a review decision.
+Approved | The approval request has been reviewed and accepted.
+Rejected | The approval request has been reviewed and declined.
+
+<p><span>All newly created approval requests are assigned a Pending status. Once an authorized user approves or rejects a request, its status is updated automatically.</span></p><p><span>Users can monitor the current status of each request through the All Approvals table or the Approval Details panel.</span></p><!--EndFragment-->
+</body>
+</html>
