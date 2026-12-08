@@ -149,15 +149,38 @@ As the user enters a search term, the All Approvals table displays matching appr
 <img width="1667" height="367" alt="image" src="https://github.com/user-attachments/assets/62732a72-094d-43a1-aa77-071849dfb5af" />
 _All Approvals table displaying search results for the keyword "Summer."_
 
-<html>
-<body>
-<!--StartFragment--><h1><span>Understanding Approval Statuses</span></h1><p><span>Each approval request is assigned a status that indicates its current stage in the approval process.</span></p>
-Status | Description
--- | --
-Pending | The approval request has been submitted and is awaiting a review decision.
-Approved | The approval request has been reviewed and accepted.
-Rejected | The approval request has been reviewed and declined.
+# Understanding Approval Statuses
 
-<p><span>All newly created approval requests are assigned a Pending status. Once an authorized user approves or rejects a request, its status is updated automatically.</span></p><p><span>Users can monitor the current status of each request through the All Approvals table or the Approval Details panel.</span></p><!--EndFragment-->
-</body>
-</html>
+Each approval request is assigned a status that indicates its current stage in the approval process.
+
+- **Pending:** The approval request has been submitted and is awaiting a review decision.
+- **Approved:** The approval request has been reviewed and accepted.
+- **Rejected:** The approval request has been reviewed and declined.
+
+All newly created approval requests are assigned a Pending status. Once an authorized user approves or rejects a request, its status is updated automatically.
+
+Users can monitor the current status of each request through the All Approvals table or the Approval Details panel.
+
+<img width="1633" height="491" alt="image" src="https://github.com/user-attachments/assets/18479686-7e0b-4986-bf33-6141c9fcc017" />
+_All Approvals table displaying Pending, Approved, and Rejected approval requests._
+
+# User Roles and Permissions
+
+Approval Tracking uses role-based permissions to control who can review approval requests.
+
+## Administrators
+
+Administrators can review pending approval requests regardless of the assigned reviewer. They can approve or reject requests and provide comments explaining their decisions.
+
+## Assigned Reviewers
+
+Staff members assigned to an approval request can access the Approval Details panel, enter reviewer comments, and approve or reject pending requests.
+
+## Review Restrictions
+
+Only administrators and assigned reviewers are authorized to approve or reject a pending approval request.
+
+Once an approval request has been approved or rejected, the review actions are no longer available. The reviewer's identity, review date and time, and reviewer comments remain available in the Approval Details panel for future reference.
+
+<img width="1617" height="737" alt="image" src="https://github.com/user-attachments/assets/3d52a1c5-16c5-44c3-a251-ccf9ac508745" />
+_Approval Details panel displaying available review actions for an assigned staff reviewer._
