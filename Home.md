@@ -1,4 +1,4 @@
-**Author: Amber Ponder**
+**Author: Amber Ponder, Matt Kirby**
 
 ## Introduction 
 
@@ -12,13 +12,15 @@ This user manual provides guidance for navigating and using the BevOS prototype.
 
 As development progresses, additional instructions and screenshots will be incorporated to reflect the functionality of the completed prototype.
 
-## Use Manual Navigation
+## User Manual Navigation
 
 The following sections provide information about the BevOS platform:
 
 * [Getting Started:](Getting-Started) Instructions for accessing BevOS, managing user sessions, and navigating the dashboard.
 
 * [Deal Management:](Deal-Management) Information about viewing, searching, and understanding deals.
+
+* [Approval Tracking:](Approval-Tracking) Instructions for creating, viewing, searching, filtering, and reviewing approval requests.
 
 * [Analytics:](Analytics) Guidance on accessing operational data and understanding available metrics.
 
