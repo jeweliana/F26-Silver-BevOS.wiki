@@ -43,3 +43,7 @@ To exit the form without submitting an approval request, click **Cancel**.
 
 <img width="1622" height="503" alt="image" src="https://github.com/user-attachments/assets/3e2e840c-6994-4285-912a-8c9799b4dda4" />
 _Create Approval Request form with completed approval request information._
+Once the approval request has been successfully submitted, a confirmation message will appear below the form. The newly created request will appear in the All Approvals table with a status of **Pending**. The form will reset, allowing the user to create another approval request.
+
+<img width="1646" height="892" alt="image" src="https://github.com/user-attachments/assets/5fd2d008-9478-4edb-b59d-23047c772f37" />
+_Successfully submitted approval request displaying a Pending status and confirmation message._
