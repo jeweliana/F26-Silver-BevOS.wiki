@@ -21,3 +21,22 @@ The All Approvals table displays the following information:
 - **Assigned Reviewer:** The individual responsible for reviewing the request.
 - **Status:** The current status of the approval request.
 - **Actions:** Available actions for managing the approval request.
+
+# Creating an Approval Request
+
+Approval requests can be created for existing deals to obtain approval for various stages of the beverage packaging process.
+
+To create an approval request:
+
+1. Select **Approvals** from the left navigation menu.
+2. Click **+ New Approval Request** in the upper-right corner of the All Approvals table.
+3. Select an existing deal from the **Deal** dropdown menu.
+4. Select the individual responsible for reviewing the request from the **Assigned Reviewer** dropdown menu.
+5. Enter a descriptive title in the **Approval Title** field.
+6. Select the appropriate category from the **Approval Type** dropdown menu.
+7. Enter any additional information or instructions in the **Description** field.
+8. Click **Submit Request** to submit the approval request.
+
+Fields marked with an asterisk (*) are required. The Description field is optional.
+
+To exit the form without submitting an approval request, click **Cancel**.
